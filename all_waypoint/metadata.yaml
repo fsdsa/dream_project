@@ -1,0 +1,32 @@
+rosbag2_bagfile_information:
+  version: 5
+  storage_identifier: sqlite3
+  duration:
+    nanoseconds: 366001942496
+  starting_time:
+    nanoseconds_since_epoch: 1746034821970230620
+  message_count: 196
+  topics_with_message_count:
+    - topic_metadata:
+        name: /global_route
+        type: dream_msgs/msg/WaypointDataArray
+        serialization_format: cdr
+        offered_qos_profiles: "- history: 3\n  depth: 0\n  reliability: 1\n  durability: 2\n  deadline:\n    sec: 9223372036\n    nsec: 854775807\n  lifespan:\n    sec: 9223372036\n    nsec: 854775807\n  liveliness: 1\n  liveliness_lease_duration:\n    sec: 9223372036\n    nsec: 854775807\n  avoid_ros_namespace_conventions: false"
+      message_count: 123
+    - topic_metadata:
+        name: /global_waypoints
+        type: dream_msgs/msg/WaypointDataArray
+        serialization_format: cdr
+        offered_qos_profiles: "- history: 3\n  depth: 0\n  reliability: 1\n  durability: 2\n  deadline:\n    sec: 9223372036\n    nsec: 854775807\n  lifespan:\n    sec: 9223372036\n    nsec: 854775807\n  liveliness: 1\n  liveliness_lease_duration:\n    sec: 9223372036\n    nsec: 854775807\n  avoid_ros_namespace_conventions: false"
+      message_count: 73
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - all_waypoint_0.db3
+  files:
+    - path: all_waypoint_0.db3
+      starting_time:
+        nanoseconds_since_epoch: 1746034821970230620
+      duration:
+        nanoseconds: 366001942496
+      message_count: 196
